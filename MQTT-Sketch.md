@@ -1,0 +1,2 @@
+## Home Assistant
+In case you use Home Assistant built-in MQTT broker, you can **push second and fourth button** together until the led lights up to register the device. It will appear in Settings / Integrations / MQTT: Mosquitto broker. This assumes you have MQTT and Mosquitto correctly set up beforehand.
