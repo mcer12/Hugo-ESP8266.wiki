@@ -1,5 +1,13 @@
 Thanks for your interest in Hugo! Check out individual sections, most of the topics should be covered.
 
+## Wiki sections
+* [Battery management](https://github.com/mcer12/Hugo-ESP8266/wiki/Battery-management)
+* [Flashing & FW update](https://github.com/mcer12/Hugo-ESP8266/wiki/Flashing-&-FW-update)
+* [Sketch: DiyHue](https://github.com/mcer12/Hugo-ESP8266/wiki/Sketch:-DiyHue)
+* [Sketch: HTTP (Basic URL)](https://github.com/mcer12/Hugo-ESP8266/wiki/Sketch:-HTTP-(Basic-URL))
+* [Sketch: MQTT](https://github.com/mcer12/Hugo-ESP8266/wiki/Sketch:-MQTT)
+* [Tips & Making custom sketch](https://github.com/mcer12/Hugo-ESP8266/wiki/Tips-&-Making-custom-sketch)
+
 ## Useful links
 
 3D printable case available here:
