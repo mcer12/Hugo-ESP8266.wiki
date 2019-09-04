@@ -1,0 +1,1 @@
+Thanks for your interest in Hugo! Check out individual sections, most of the topics should be covered.
