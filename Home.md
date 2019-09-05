@@ -7,6 +7,7 @@ Thanks for your interest in Hugo! Check out individual sections, most of the top
 * [Sketch: HTTP (Basic URL)](https://github.com/mcer12/Hugo-ESP8266/wiki/Sketch:-HTTP-(Basic-URL))
 * [Sketch: MQTT](https://github.com/mcer12/Hugo-ESP8266/wiki/Sketch:-MQTT)
 * [Tips & Making custom sketch](https://github.com/mcer12/Hugo-ESP8266/wiki/Tips-&-Making-custom-sketch)
+* [HW Modifications](https://github.com/mcer12/Hugo-ESP8266/wiki/HW-Modifications)
 
 ## Useful links
 
