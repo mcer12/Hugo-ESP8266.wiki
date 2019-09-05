@@ -6,3 +6,6 @@ If you really need a GPIO, that's not being used internally during boot you can 
 ## Adding IR blaster
 This is NOT IR remote, but with skilled soldering, you can replace status LED (GPIO5) with side-positioned smd IR LED. The functional range of such IR blaster is questionable but status led is positioned rather conveniently for that.  
 You will also have to print custom enclosure with a hole at the front for IR blaster.
+
+## Running the remote without battery
+If for whatever reason you want to detach the battery, you can do that and power the device directly from USB port or GPIO header.
