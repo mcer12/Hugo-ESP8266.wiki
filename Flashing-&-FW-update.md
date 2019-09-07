@@ -20,7 +20,8 @@ NOTE: OTA doesn't erase SPIFFS and old data will remain intact. This shouldn't b
 
 ## C) SERIAL BREAKOUT
 Once you open up the enclosure, you will find the usual breakout pins for ESP8266:  
-**VCC, GND, RX, TX, GPIO0**  
-You can solder right-angle header to them but you will have to modify the enclosure model to create a hole on the side.
+**3.3V, GND, RX, TX, GPIO0**  
+You can solder right-angle header to them but you will have to modify the enclosure model to create a hole on the side.  
 
+NOTE: ESP8266 Arduino core 2.5.1 and 2.5.2 are bugged and you won't be able to flash the device using serial breakout. Downgrade to 2.5.0 to fix the issue.  
 **IMPORTANT: Do NOT connect VCC to external power source if the battery is connected!**
