@@ -5,4 +5,4 @@
 4. (Optional) To further improve performance and battery life, you can add your router's gateway IP address and also pick a static IP for your remote. You will also have to set the static IP on your router.
 
 ## Battery level
-You can use [blvl] shortcode to add battery level to the url. There is an example in config portal.
+You can use **[blvl]** shortcode to add battery level to the url. There is an example in config portal.
