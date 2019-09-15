@@ -25,6 +25,7 @@ NOTE: OTA doesn't erase SPIFFS and old data will remain intact. This shouldn't b
 You can solder right-angle header to them but you will have to modify the enclosure model to create a hole on the side.  
 * Before you proceed with the flashing, make sure the device is in deep sleep and not active. Connect your serial converter to the pins and push any button to enter flash mode. 
 * In case there is a bug in the software that prevents the device in going to sleep, connect the serial breakout and short RST pin to ground for a brief moment. This will put the device into flash mode.
-* Once you have the wiring correctly hooked up and the device is in flash mode, you will flash it the same way as with USB.
+* Once you have the wiring correctly hooked up and the device is in flash mode, you will flash it the same way as with USB.  
+
 NOTE: ESP8266 Arduino core 2.5.1 and 2.5.2 are bugged and you won't be able to flash the device using serial breakout. Downgrade to 2.5.0 to fix the issue.  
 **IMPORTANT: Do NOT connect VCC to external power source if the battery is connected!**
