@@ -16,14 +16,14 @@ NOTE: If the device doesn't show up in available ports, you probably don't have 
 4. Upload your sketch as usual  
 
 NOTE: For OTA, you need to first set your wifi credentials in Hugo's config portal.  
-NOTE: OTA doesn't erase SPIFFS and old data will remain intact. This shouldn't be an issue in most cases but be aware of this.
+NOTE: OTA doesn't erase SPIFFS and old configuration will remain intact. This shouldn't be an issue in most cases but be aware of this.
 
 ## C) SERIAL BREAKOUT
-* Serial breakout the least pleasant way of flashing, a last resort when both USB and OTA are unavailable.
+* Serial breakout is the least pleasant way of flashing, a last resort when both USB and OTA are unavailable.
 * Once you open up the enclosure, you will find the usual breakout pins for ESP8266:  
 **3.3V, GND, RX, TX, GPIO0**  
 You can solder right-angle header to them but you will have to modify the enclosure model to create a hole on the side.  
-* Before you proceed with the flashing, make sure the device is in deep sleep and not active. Connect your serial converter to the pins and push any button to enter flash mode. 
+* Before you proceed with flashing, make sure the device is in deep sleep and not active. Connect your serial converter to the pins and push any button to enter flash mode. 
 * In case there is a bug in the software that prevents the device in going to sleep, connect the serial breakout and short RST pin to ground for a brief moment. This will put the device into flash mode.
 * Once you have the wiring correctly hooked up and the device is in flash mode, you will flash it the same way as with USB.  
 
