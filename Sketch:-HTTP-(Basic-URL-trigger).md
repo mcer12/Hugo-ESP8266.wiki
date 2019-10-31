@@ -11,5 +11,6 @@ Since version 1.4 you can find MAC address on config portal. Also, config portal
 ## Changing settings
 **Push and hold buttons 1 + 4** until the led indicator starts blinking. To shut down Config AP and resume normal function, just push any button.
 
-## Battery level
-You can use **[blvl]** shortcode to add battery level to the url. There is an example in config portal.
+### HTTP sketch specific options
+* You can use **[blvl]** shortcode to insert battery level to the url.  
+* You can use **[mac]** shortcode to insert MAC address to the url.
