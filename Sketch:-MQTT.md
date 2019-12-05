@@ -11,5 +11,5 @@ Since version 1.3.1 you can find MAC address on config portal. Also, config port
 **Push and hold buttons 1 and 4** until the led indicator starts blinking. To shut down Config AP and resume normal function, just push any button.
 
 ## Home Assistant
-In case you use Home Assistant built-in MQTT broker, you can **push and hold buttons 2 + 4** until the led lights up to register the device. It will appear in Settings / Integrations / MQTT: Mosquitto broker. This assumes you have MQTT and Mosquitto correctly set up beforehand.  
-Use suggested topics and payloads with Home Assistant.
+* In case you use Home Assistant built-in MQTT broker, you can **push and hold buttons 2 + 4** until the led lights up to register the device. It will appear in Settings / Integrations / MQTT: Mosquitto broker. This assumes you have MQTT and Mosquitto correctly set up beforehand.  
+* **IMPORTANT:** Use the example topics for all buttons and battery with Home Assistant. You can use any value for the payloads, just make sure it's different for each button ("1", "2" etc. will suffice).
