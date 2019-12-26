@@ -2,4 +2,4 @@ The device has built-in battery sensing, using high resistance voltage divider. 
 ### Things to note
 * Voltage below 3.5V is interpreded as 0%.  
 * Battery protection cuts power at 2.9V, if you drain the battery completely.
-
+* Since Config AP draws a lot of energy, battery voltage will gradually drop while Config portal is active and will crawl back up once the device is put back to sleep. Battery percentage bar is therefore only accurate right after Config portal has started.
