@@ -1,0 +1,1 @@
+Hugo is directly compatible with Home Assistant using Mosquitto MQTT broker and is very easy to set up. Check out [MQTT Sketch](https://github.com/mcer12/Hugo-ESP8266/wiki/Sketch:-MQTT) on how to start.
