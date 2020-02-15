@@ -3,11 +3,11 @@ You can flash your own Arduino sketch or pick one in this project's Firmwares di
 
 ## A) USB
 1. Connect the device to your PC via microUSB connector  
-2. Choose appropriate COM port in arduino IDE and select correct settings as shown on the figure below (pay attention to Flash size and reset method settings).  
+2. Choose appropriate COM port in arduino IDE and select correct settings as shown on the figure below (pay attention to Flash size and reset method settings, screenshot is for version 2.6.3 and can differ a bit in other versions of ESP826 board manager).  
 3. Upload the sketch. The integrated CH340 chip should handle up to 921600 baud but if you're having issues, lower the baud rate to 115200  
 NOTE: If the device doesn't show up in available ports, you probably don't have CH340 driver installed
   
-![alt text](https://raw.githubusercontent.com/mcer12/Hugo-ESP8266/master/Images/ide_settings.png)
+![alt text](https://raw.githubusercontent.com/mcer12/Hugo-ESP8266/master/Images/ide_settings_2.6.3.png)
 
 ## B) Arduino OTA
 1. If you have Arduino IDE open, close it. (If you don't do this, the OTA port might not pop up)  
